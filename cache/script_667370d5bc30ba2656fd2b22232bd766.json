@@ -1,0 +1,76 @@
+{
+    "title": "Understanding Create an animated explainer video about How Solar Panels Work.\n\nInclude:\n- Sunlight conversion process\n- Solar cells\n- Electricity generation\n- Home usage\n- Benefits of solar energy\n\nUse animated shapes, moving arrows, labels, transitions, and professional narration.\n\nDuration: 2-3 minutes.\nStyle: Kurzgesagt-inspired educational animation.",
+    "language": "English",
+    "scenes": [
+        {
+            "scene_number": 1,
+            "narration_text": "Let's visualize the inner workings of Create an animated explainer video about How Solar Panels Work.\n\nInclude:\n- Sunlight conversion process\n- Solar cells\n- Electricity generation\n- Home usage\n- Benefits of solar energy\n\nUse animated shapes, moving arrows, labels, transitions, and professional narration.\n\nDuration: 2-3 minutes.\nStyle: Kurzgesagt-inspired educational animation.. We start with the energy or data source at the center.",
+            "visual_prompt": "A glowing central core representing power and initialization.",
+            "keywords": [
+                "System Core",
+                "Energy Source"
+            ],
+            "shapes": [
+                {
+                    "type": "circle",
+                    "label": "Source Core",
+                    "motion": "scale_up",
+                    "color": "#00E5FF"
+                }
+            ]
+        },
+        {
+            "scene_number": 2,
+            "narration_text": "Next, energy flows outward along the connectors, distributing power across the nodes of the system.",
+            "visual_prompt": "Connecting lines radiating from a central point to outer modules.",
+            "keywords": [
+                "Distribution",
+                "Connectors",
+                "Nodes"
+            ],
+            "shapes": [
+                {
+                    "type": "line",
+                    "label": "Connector A",
+                    "motion": "fade_in",
+                    "color": "#76FF03"
+                },
+                {
+                    "type": "line",
+                    "label": "Connector B",
+                    "motion": "fade_in",
+                    "color": "#76FF03"
+                },
+                {
+                    "type": "circle",
+                    "label": "Node 1",
+                    "motion": "scale_up",
+                    "color": "#FF3D00"
+                },
+                {
+                    "type": "circle",
+                    "label": "Node 2",
+                    "motion": "scale_up",
+                    "color": "#FF3D00"
+                }
+            ]
+        },
+        {
+            "scene_number": 3,
+            "narration_text": "And that is how the cycles interact. Clean, structured, and highly collaborative.",
+            "visual_prompt": "A synchronized mechanical or systemic cycle looping seamlessly.",
+            "keywords": [
+                "System Sync",
+                "Loop Completed"
+            ],
+            "shapes": [
+                {
+                    "type": "rectangle",
+                    "label": "Stable Loop",
+                    "motion": "rotate",
+                    "color": "#D500F9"
+                }
+            ]
+        }
+    ]
+}

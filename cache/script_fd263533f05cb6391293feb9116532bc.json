@@ -1,0 +1,72 @@
+{
+    "title": "Understanding Explain Machine Learning",
+    "language": "English",
+    "scenes": [
+        {
+            "scene_number": 1,
+            "narration_text": "Welcome! Today, we are exploring Explain Machine Learning. Let's break this complex concept down step by step.",
+            "visual_prompt": "A sketch representing the core idea of Explain Machine Learning.",
+            "keywords": [
+                "Explain Machine Learning",
+                "Introduction",
+                "Core Idea"
+            ],
+            "shapes": [
+                {
+                    "type": "circle",
+                    "label": "Core Idea",
+                    "motion": "scale_up",
+                    "color": "#1E88E5"
+                }
+            ]
+        },
+        {
+            "scene_number": 2,
+            "narration_text": "How does it work? There are two primary mechanisms. First, we establish our inputs and parameters. Second, we process them dynamically.",
+            "visual_prompt": "A flow diagram showing inputs connecting to a processing box.",
+            "keywords": [
+                "Mechanism",
+                "1. Inputs",
+                "2. Processing"
+            ],
+            "shapes": [
+                {
+                    "type": "rectangle",
+                    "label": "Inputs",
+                    "motion": "slide_left",
+                    "color": "#43A047"
+                },
+                {
+                    "type": "arrow",
+                    "label": "Flow",
+                    "motion": "fade_in",
+                    "color": "#E53935"
+                },
+                {
+                    "type": "rectangle",
+                    "label": "Processing",
+                    "motion": "scale_up",
+                    "color": "#8E24AA"
+                }
+            ]
+        },
+        {
+            "scene_number": 3,
+            "narration_text": "In conclusion, Explain Machine Learning empowers us to solve modern problems efficiently. Thank you for learning with us today!",
+            "visual_prompt": "A lightbulb or success icon representing knowledge and completion.",
+            "keywords": [
+                "Key Takeaway",
+                "Efficiency",
+                "Finished!"
+            ],
+            "shapes": [
+                {
+                    "type": "circle",
+                    "label": "Solution",
+                    "motion": "rotate",
+                    "color": "#FDD835"
+                }
+            ]
+        }
+    ]
+}

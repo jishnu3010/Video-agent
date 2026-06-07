@@ -1,0 +1,13 @@
+streamlit>=1.35.0
+moviepy>=1.0.3
+opencv-python>=4.9.0.80
+numpy>=1.24.0
+pillow>=10.0.0
+google-generativeai>=0.5.0
+openai>=1.20.0
+groq>=0.9.0
+edge-tts>=6.1.12
+python-dotenv>=1.0.1
+requests>=2.31.0
+assemblyai>=0.23.0
+

@@ -1,0 +1,101 @@
+[
+    {
+        "title": "Understanding How AI personalized tutoring is transforming high school classrooms.",
+        "prompt": "How AI personalized tutoring is transforming high school classrooms.",
+        "mode": "standard",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 26.78,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_standard_1478598225.mp4",
+        "timestamp": "2026-06-07 11:55:12",
+        "generation_time_sec": 76.2
+    },
+    {
+        "title": "Understanding Create an animated explainer video about How Solar Panels Work.\n\nInclude:\n- Sunlight conversion process\n- Solar cells\n- Electricity generation\n- Home usage\n- Benefits of solar energy\n\nUse animated shapes, moving arrows, labels, transitions, and professional narration.\n\nDuration: 2-3 minutes.\nStyle: Kurzgesagt-inspired educational animation.",
+        "prompt": "Create an animated explainer video about How Solar Panels Work.\n\nInclude:\n- Sunlight conversion process\n- Solar cells\n- Electricity generation\n- Home usage\n- Benefits of solar energy\n\nUse animated shapes, moving arrows, labels, transitions, and professional narration.\n\nDuration: 2-3 minutes.\nStyle: Kurzgesagt-inspired educational animation.\n",
+        "mode": "animated",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 49.06,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_animated_3589471015.mp4",
+        "timestamp": "2026-06-06 20:48:32",
+        "generation_time_sec": 91.3
+    },
+    {
+        "title": "Understanding Explain Artificial Intelligence",
+        "prompt": "Explain Artificial Intelligence",
+        "mode": "standard",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 22.72,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_standard_2095873227.mp4",
+        "timestamp": "2026-06-06 20:29:13",
+        "generation_time_sec": 30.8
+    },
+    {
+        "title": "Understanding Offline Fallback Verification Prompt",
+        "prompt": "Offline Fallback Verification Prompt",
+        "mode": "standard",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 23.06,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_standard_1769618665.mp4",
+        "timestamp": "2026-06-06 20:24:49",
+        "generation_time_sec": 28.5
+    },
+    {
+        "title": "Understanding How Solar Panels Work",
+        "prompt": "How Solar Panels Work",
+        "mode": "animated",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 20.23,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_animated_3086289099.mp4",
+        "timestamp": "2026-06-06 20:24:21",
+        "generation_time_sec": 35.0
+    },
+    {
+        "title": "Understanding Explain Machine Learning",
+        "prompt": "Explain Machine Learning",
+        "mode": "whiteboard",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 29.88,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_whiteboard_3252948079.mp4",
+        "timestamp": "2026-06-06 20:23:46",
+        "generation_time_sec": 47.8
+    },
+    {
+        "title": "Understanding What is Artificial Intelligence?",
+        "prompt": "What is Artificial Intelligence?",
+        "mode": "standard",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 23.83,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_standard_3062523879.mp4",
+        "timestamp": "2026-06-06 20:22:58",
+        "generation_time_sec": 30.1
+    },
+    {
+        "title": "Understanding What is Artificial Intelligence?",
+        "prompt": "What is Artificial Intelligence?",
+        "mode": "standard",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 23.83,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_standard_3062523879.mp4",
+        "timestamp": "2026-06-06 20:22:28",
+        "generation_time_sec": 34.8
+    },
+    {
+        "title": "Understanding Explain Artificial Intelligence",
+        "prompt": "Explain Artificial Intelligence",
+        "mode": "standard",
+        "language": "English",
+        "aspect_ratio": "16:9",
+        "duration": 22.72,
+        "video_path": "C:\\Users\\jishn\\OneDrive\\Desktop\\video-agent\\output\\final_standard_1768589821.mp4",
+        "timestamp": "2026-06-06 20:20:34",
+        "generation_time_sec": 32.9
+    }
+]

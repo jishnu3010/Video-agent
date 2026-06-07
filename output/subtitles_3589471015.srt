@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:02,787
+Let's visualize the inner workings
+
+2
+00:00:02,787 --> 00:00:05,575
+of Create an animated explainer
+
+3
+00:00:05,575 --> 00:00:08,363
+video about How Solar Panels
+
+4
+00:00:08,363 --> 00:00:11,150
+Work. Include: - Sunlight conversion
+
+5
+00:00:11,150 --> 00:00:13,938
+process - Solar cells -
+
+6
+00:00:13,938 --> 00:00:16,726
+Electricity generation - Home usage
+
+7
+00:00:16,726 --> 00:00:19,513
+- Benefits of solar energy
+
+8
+00:00:19,513 --> 00:00:22,301
+Use animated shapes, moving arrows,
+
+9
+00:00:22,301 --> 00:00:25,089
+labels, transitions, and professional narration.
+
+10
+00:00:25,089 --> 00:00:27,876
+Duration: 2-3 minutes. Style: Kurzgesagt-inspired
+
+11
+00:00:27,876 --> 00:00:30,664
+educational animation.. We start with
+
+12
+00:00:30,664 --> 00:00:33,452
+the energy or data source
+
+13
+00:00:33,452 --> 00:00:36,240
+at the center.
+
+14
+00:00:36,240 --> 00:00:38,320
+Next, energy flows outward along
+
+15
+00:00:38,320 --> 00:00:40,399
+the connectors, distributing power across
+
+16
+00:00:40,400 --> 00:00:42,480
+the nodes of the system.
+
+17
+00:00:42,480 --> 00:00:44,673
+And that is how the
+
+18
+00:00:44,673 --> 00:00:46,866
+cycles interact. Clean, structured, and
+
+19
+00:00:46,866 --> 00:00:49,060
+highly collaborative.
+

@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:02,334
+Welcome! Today, we are exploring
+
+2
+00:00:02,334 --> 00:00:04,669
+Explain Machine Learning. Let's break
+
+3
+00:00:04,669 --> 00:00:07,004
+this complex concept down step
+
+4
+00:00:07,004 --> 00:00:09,339
+by step.
+
+5
+00:00:09,339 --> 00:00:11,720
+How does it work? There
+
+6
+00:00:11,720 --> 00:00:14,100
+are two primary mechanisms. First,
+
+7
+00:00:14,100 --> 00:00:16,480
+we establish our inputs and
+
+8
+00:00:16,480 --> 00:00:18,859
+parameters. Second, we process them
+
+9
+00:00:18,859 --> 00:00:21,239
+dynamically.
+
+10
+00:00:21,240 --> 00:00:23,400
+In conclusion, Explain Machine Learning
+
+11
+00:00:23,400 --> 00:00:25,560
+empowers us to solve modern
+
+12
+00:00:25,560 --> 00:00:27,720
+problems efficiently. Thank you for
+
+13
+00:00:27,720 --> 00:00:29,880
+learning with us today!
+
